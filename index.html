@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>我的第一個網站</title>
+    <style>
+        body {
+            font-family: sans-serif;
+            text-align: center;
+            background: #f0f4ff;
+            padding: 50px 20px;
+        }
+
+        button {
+            padding: 12px 24px;
+            font-size: 20px;
+            cursor: pointer;
+        }
+    </style>
+</head>
+<body>
+    <h1>我的第一個網頁遊戲</h1>
+    <p>歡迎來到我的網站！</p>
+
+    <h2>目前分數：<span id="score">0</span></h2>
+
+    <button onclick="addScore()">點我加分</button>
+    <button onclick="resetScore()">重新開始</button>
+
+    <script>
+        let score = 0;
+
+        function addScore() {
+            score++;
+            document.getElementById("score").textContent = score;
+        }
+
+        function resetScore() {
+            score = 0;
+            document.getElementById("score").textContent = score;
+        }
+    </script>
+</body>
+</html>
